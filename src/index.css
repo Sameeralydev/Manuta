@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 bg-surface-page font-sans text-ink-dark antialiased;
+  }
+
+  * {
+    @apply border-surface-border;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-ink-dark;
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-space {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .card-base {
+    @apply rounded-2xl border border-surface-border bg-surface-card shadow-sm transition duration-300;
+  }
+
+  .input-base {
+    @apply w-full rounded-xl border border-surface-border bg-white px-4 py-3 text-sm text-ink-dark outline-none transition placeholder:text-ink-muted focus:border-brand-red focus:ring-4 focus:ring-brand-red/10;
+  }
+}
